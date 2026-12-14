@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>半月焙煎所｜12月の豆と、店のこと</title>
+  <meta name="claude:search" content="A sample landing page for a fictional small coffee roastery, built with Tailwind CSS. Kraft-paper background, dark brown text and one deep green accent, Japanese mincho headings, a vertical-writing headline, an asymmetric magazine-like layout, this month's beans with origin, process, roast level, tasting notes and roast dates, a note from the owner, a drink price list, seating and Wi-Fi details, opening hours, and two hand-drawn style SVG illustrations. Portfolio sample; the shop is fictional.">
+  <meta name="description" content="架空の小さな焙煎所「半月焙煎所」のサンプルページです。今月の豆、飲みものの値段、席や営業時間を載せています。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Zen Kaku Gothic New"', 'system-ui', 'sans-serif'],
+            mincho: ['"Shippori Mincho"', 'serif'],
+          },
+          colors: {
+            paper: '#efe6d8',
+            kraft: '#e2d4bd',
+            ink: '#3a2a1f',
+            sub: '#6a5546',
+            moss: '#2f4a3a',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* 紙のざらつき（インラインのノイズ。画像ファイルは使わない） */
+    body {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .23 0 0 0 0 .16 0 0 0 0 .12 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    /* 値段表の点線リーダー */
+    .leader { border-bottom: 1px dotted #6a5546; transform: translateY(-.35em); }
+  </style>
+</head>
+
+<body class="bg-paper font-sans leading-loose text-ink antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">本文へ</a>
+
+  <!-- 手描き風に線を揺らすフィルター -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5"/>
+    </filter>
+  </svg>
+
+  <header class="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-8 gap-y-3 border-b border-ink/30 px-5 pb-4 pt-6 sm:px-8">
+    <a href="#" class="font-mincho text-2xl font-bold tracking-wider">半月焙煎所</a>
+    <nav aria-label="ページ内の案内">
+      <ul class="flex flex-wrap gap-x-6 gap-y-1 text-sm">
+        <li><a class="underline-offset-4 hover:underline" href="#beans">今月の豆</a></li>
+        <li><a class="underline-offset-4 hover:underline" href="#drinks">飲みもの</a></li>
+        <li><a class="underline-offset-4 hover:underline" href="#shop">店のこと</a></li>
+        <li><a class="underline-offset-4 hover:underline" href="#hours">営業時間</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="mx-auto max-w-6xl px-5 sm:px-8">
+
+    <!-- 冒頭 -->
+    <section class="grid gap-8 py-12 md:grid-cols-12 md:gap-6 md:py-20" aria-labelledby="lead">
+      <h1 id="lead" class="font-mincho text-3xl font-bold leading-snug tracking-wide sm:text-4xl md:order-3 md:col-span-3 md:h-[27rem] md:justify-self-end md:text-[2.6rem] md:leading-[1.5] md:[writing-mode:vertical-rl]">
+        今月は、<br>エチオピアの浅煎りを<br>焼いています。
+      </h1>
+
+      <div class="md:order-1 md:col-span-4 md:self-end">
+        <p class="border-l-4 border-moss pl-4 text-sm">
+          直近の焙煎日　<strong class="font-bold">12月13日（日）</strong><br>
+          次の焙煎　12月16日（水）の朝
+        </p>
+        <p class="mt-6">
+          焙煎機1台、14席の小さな店です。豆は月に3種類だけ仕入れて、週に2回、開店前に焼いています。
+        </p>
+        <p class="mt-4">
+          店で飲めるのも、量り売りしているのも、同じ豆です。飲んで気に入ったものを100gから持ち帰れます。
+        </p>
+        <a href="#beans" class="mt-6 inline-block border-b border-ink pb-0.5 text-sm font-bold hover:border-moss hover:text-moss">12月の豆を読む</a>
+      </div>
+
+      <!-- 焙煎機の絵 -->
+      <div class="md:order-2 md:col-span-5 md:self-center">
+        <svg viewBox="0 0 400 340" class="mx-auto h-auto w-full max-w-sm" role="img" aria-labelledby="roaster-title">
+          <title id="roaster-title">小さなドラム式焙煎機の線画</title>
+          <g filter="url(#wobble)" fill="none" stroke="#3a2a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <!-- 煙突 -->
+            <path d="M96 150V28h34v104"/>
+            <path d="M90 28h46"/>
+            <!-- ホッパー -->
+            <path d="M176 44h92l-26 52h-40z"/>
+            <path d="M204 96v16M240 96v16"/>
+            <!-- ドラム -->
+            <path d="M92 150c0-24 20-40 44-40h140c30 0 52 22 52 54v40c0 30-22 52-52 52H136c-24 0-44-18-44-42z"/>
+            <circle cx="268" cy="184" r="50"/>
+            <circle cx="268" cy="184" r="20"/>
+            <path d="M268 164v40M248 184h40"/>
+            <!-- のぞき窓とつまみ -->
+            <circle cx="150" cy="170" r="13"/>
+            <path d="M126 214h52M126 228h34"/>
+            <!-- 排出口と冷却皿 -->
+            <path d="M300 226l34 30"/>
+            <path d="M286 272h96l-10 26h-76z"/>
+            <!-- 脚 -->
+            <path d="M120 256l-14 62M238 256l10 62M88 318h180"/>
+          </g>
+          <!-- こぼれた豆 -->
+          <g filter="url(#wobble)" fill="#2f4a3a" stroke="none">
+            <ellipse cx="312" cy="266" rx="7" ry="4.5" transform="rotate(-20 312 266)"/>
+            <ellipse cx="336" cy="264" rx="7" ry="4.5" transform="rotate(25 336 264)"/>
+            <ellipse cx="356" cy="267" rx="7" ry="4.5" transform="rotate(-8 356 267)"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 今月の豆 -->
+    <section id="beans" class="border-t border-ink/30 py-14 md:py-20" aria-labelledby="beans-title">
+      <div class="grid gap-6 md:grid-cols-12">
+        <div class="md:col-span-3">
+          <h2 id="beans-title" class="font-mincho text-3xl font-bold tracking-wide">12月の豆</h2>
+          <p class="mt-3 text-sm text-sub">3種類。なくなり次第、翌月の豆に替わります。値段は100gあたり、税込です。</p>
+        </div>
+
+        <div class="md:col-span-9">
+          <!-- いちばん推している豆は大きく -->
+          <article class="border-t-2 border-ink pt-6">
+            <p class="text-sm font-bold text-moss">今月いちばん多く焼いている豆</p>
+            <div class="mt-1 flex flex-wrap items-baseline justify-between gap-x-6">
+              <h3 class="font-mincho text-3xl font-bold sm:text-4xl">エチオピア　浅煎り</h3>
+              <p class="font-mincho text-2xl">980円</p>
+            </div>
+            <div class="mt-5 grid gap-6 sm:grid-cols-5">
+              <p class="sm:col-span-3">
+                紅茶のように軽くて、レモンと白い花の香りがします。熱いうちは酸味が先に来ますが、少し冷めるとはちみつのような甘さが出てきます。ミルクは入れないほうが合います。
+              </p>
+              <dl class="grid grid-cols-[5em_1fr] content-start gap-y-1 text-sm sm:col-span-2">
+                <dt class="text-sub">産地</dt><dd>エチオピア南部・標高2,000m前後</dd>
+                <dt class="text-sub">精製</dt><dd>ウォッシュド（水洗式）</dd>
+                <dt class="text-sub">焙煎度</dt><dd>浅煎り</dd>
+                <dt class="text-sub">焙煎日</dt><dd>12月13日</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article class="mt-10 grid gap-x-8 gap-y-3 border-t border-ink/40 pt-6 sm:grid-cols-5">
+            <div class="sm:col-span-2">
+              <h3 class="font-mincho text-2xl font-bold">グアテマラ　中煎り</h3>
+              <p class="font-mincho text-lg">900円</p>
+            </div>
+            <div class="sm:col-span-3">
+              <p>ミルクチョコレートとくるみ。後味にオレンジの皮のような苦みが少し残ります。毎日飲んでも飽きない味で、カフェオレにも使っています。</p>
+              <p class="mt-2 text-sm text-sub">西部の高地産／ウォッシュド／焙煎日 12月13日</p>
+            </div>
+          </article>
+
+          <article class="mt-8 grid gap-x-8 gap-y-3 border-t border-ink/40 pt-6 sm:grid-cols-5">
+            <div class="sm:col-span-2">
+              <h3 class="font-mincho text-2xl font-bold">インドネシア　深煎り</h3>
+              <p class="font-mincho text-lg">860円</p>
+            </div>
+            <div class="sm:col-span-3">
+              <p>黒糖と杉の木の香り。どっしりした苦みで、酸味はほとんどありません。年末の焼き菓子に合わせて、いつもより少しだけ深く焼きました。</p>
+              <p class="mt-2 text-sm text-sub">スマトラ島北部産／スマトラ式／焙煎日 12月10日</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 店主のひとこと -->
+    <section class="border-t border-ink/30 py-14 md:py-20" aria-labelledby="note-title">
+      <div class="grid gap-6 md:grid-cols-12">
+        <figure class="bg-kraft p-7 sm:p-10 md:col-span-7 md:col-start-5 md:flex md:flex-row-reverse md:gap-8">
+          <h2 id="note-title" class="font-mincho text-xl font-bold tracking-widest text-moss md:[writing-mode:vertical-rl]">店主より</h2>
+          <div class="mt-4 md:mt-0">
+            <blockquote class="font-mincho text-lg leading-loose">
+              <p>エチオピアは、今年は例年より粒が小さめでした。火が入りやすいので、いつもより30秒ほど早く釜から出しています。</p>
+              <p class="mt-4">淹れるときは、お湯を少し冷ましてから（90℃くらい）がおすすめです。沸かしたてだと、せっかくの香りが飛んでしまいます。</p>
+              <p class="mt-4">淹れ方がわからないときは、カウンターで聞いてください。手が空いていれば、目の前で淹れながら説明します。</p>
+            </blockquote>
+            <figcaption class="mt-5 text-sm text-sub">12月14日　焙煎のあとに</figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 飲みもの -->
+    <section id="drinks" class="border-t border-ink/30 py-14 md:py-20" aria-labelledby="drinks-title">
+      <div class="grid gap-10 md:grid-cols-12">
+        <div class="md:col-span-7">
+          <h2 id="drinks-title" class="font-mincho text-3xl font-bold tracking-wide">店で飲めるもの</h2>
+          <p class="mt-3 text-sm text-sub">すべて税込。注文を受けてから豆を挽くので、3〜4分かかります。</p>
+
+          <ul class="mt-8 space-y-4">
+            <li>
+              <div class="flex items-baseline gap-3">
+                <span class="font-bold">ハンドドリップ</span><span class="leader flex-1" aria-hidden="true"></span><span class="font-mincho text-lg">600円</span>
+              </div>
+              <p class="text-sm text-sub">今月の3種類から選べます。アイスは50円増し。</p>
+            </li>
+            <li>
+              <div class="flex items-baseline gap-3">
+                <span class="font-bold">飲みくらべ（3種・各80ml）</span><span class="leader flex-1" aria-hidden="true"></span><span class="font-mincho text-lg">950円</span>
+              </div>
+              <p class="text-sm text-sub">どれを買うか迷ったときに。豆の説明を書いた紙が付きます。</p>
+            </li>
+            <li>
+              <div class="flex items-baseline gap-3">
+                <span class="font-bold">カフェオレ</span><span class="leader flex-1" aria-hidden="true"></span><span class="font-mincho text-lg">680円</span>
+              </div>
+              <p class="text-sm text-sub">グアテマラを濃いめに淹れて、温めた牛乳で割ります。</p>
+            </li>
+            <li>
+              <div class="flex items-baseline gap-3">
+                <span class="font-bold">バタートースト</span><span class="leader flex-1" aria-hidden="true"></span><span class="font-mincho text-lg">380円</span>
+              </div>
+              <p class="text-sm text-sub">厚切り1枚。11時までは、飲みものと一緒で200円。</p>
+            </li>
+            <li>
+              <div class="flex items-baseline gap-3">
+                <span class="font-bold">りんごジュース</span><span class="leader flex-1" aria-hidden="true"></span><span class="font-mincho text-lg">450円</span>
+              </div>
+              <p class="text-sm text-sub">コーヒーが苦手な方、お子さんに。</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 麻袋の絵と量り売りの案内 -->
+        <aside class="md:col-span-4 md:col-start-9 md:pt-16" aria-labelledby="takeout-title">
+          <svg viewBox="0 0 260 240" class="h-auto w-48 md:w-full md:max-w-[15rem]" role="img" aria-labelledby="sack-title">
+            <title id="sack-title">口をひもで縛った麻袋と、こぼれた豆の線画</title>
+            <g filter="url(#wobble)" fill="none" stroke="#3a2a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M70 68c-26 40-42 86-34 126 4 22 24 30 86 30s84-8 90-30c10-40-8-88-36-126"/>
+              <path d="M70 68c-8-14-10-26-4-38 20 8 40-6 58 0s34 8 54-2c6 14 4 28-2 40"/>
+              <path d="M66 66c36 8 76 8 112 2"/>
+              <path d="M150 70c14 10 24 26 18 40M144 72c-4 16-14 26-26 30"/>
+              <!-- 袋の織り目 -->
+              <path d="M62 130h14M92 150h14M150 142h14M74 180h14M130 186h14M168 172h14" stroke-width="2"/>
+            </g>
+            <g filter="url(#wobble)" fill="#2f4a3a">
+              <ellipse cx="216" cy="222" rx="8" ry="5" transform="rotate(-25 216 222)"/>
+              <ellipse cx="238" cy="226" rx="8" ry="5" transform="rotate(15 238 226)"/>
+              <ellipse cx="226" cy="206" rx="8" ry="5" transform="rotate(40 226 206)"/>
+            </g>
+          </svg>
+          <h3 id="takeout-title" class="mt-6 font-mincho text-xl font-bold">豆の量り売り</h3>
+          <p class="mt-2 text-sm">100gから、10g単位で量ります。その場で挽くこともできるので、使っている器具（ペーパー、フレンチプレスなど）を教えてください。</p>
+          <p class="mt-2 text-sm">袋を持ってきてくれた方は、30円引きです。</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 店のこと・営業時間 -->
+    <section id="shop" class="border-t border-ink/30 py-14 md:py-20" aria-labelledby="shop-title">
+      <div class="grid gap-12 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <h2 id="shop-title" class="font-mincho text-3xl font-bold tracking-wide">店のこと</h2>
+          <dl class="mt-6 divide-y divide-ink/25 border-y border-ink/25 text-sm">
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">席</dt><dd>14席（カウンター6、2人がけのテーブル4つ）</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">Wi-Fi</dt><dd>ありません</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">電源</dt><dd>カウンターの端に2口だけ</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">支払い</dt><dd>現金、クレジットカード、QRコード決済</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">たばこ</dt><dd>全席禁煙</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">お子さん</dt><dd>歓迎です。ベビーカーは入口でたためば入れます</dd></div>
+            <div class="grid grid-cols-[6.5em_1fr] py-3"><dt class="font-bold">焙煎の日</dt><dd>水曜と日曜の朝。開店直後は少し煙たいことがあります</dd></div>
+          </dl>
+        </div>
+
+        <div id="hours" class="md:col-span-6 md:col-start-7 md:pt-12">
+          <h2 class="font-mincho text-3xl font-bold tracking-wide">営業時間と場所</h2>
+          <table class="mt-6 w-full text-left">
+            <caption class="sr-only">曜日ごとの営業時間</caption>
+            <tbody>
+              <tr class="border-b border-ink/25">
+                <th scope="row" class="py-3 font-normal">火〜金</th>
+                <td class="py-3 text-right font-mincho text-xl">8時 〜 18時</td>
+              </tr>
+              <tr class="border-b border-ink/25">
+                <th scope="row" class="py-3 font-normal">土・日・祝</th>
+                <td class="py-3 text-right font-mincho text-xl">9時 〜 17時</td>
+              </tr>
+              <tr class="border-b border-ink/25">
+                <th scope="row" class="py-3 font-normal">月曜</th>
+                <td class="py-3 text-right font-mincho text-xl">休み</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="mt-3 text-sm text-sub">飲みものの注文は閉店30分前まで。年末は12月29日まで、年始は1月5日から開けます。</p>
+
+          <address class="mt-8 not-italic">
+            〇〇市〇〇町1-2-3（架空）<br>
+            <span class="text-sm text-sub">〇〇駅の北口から歩いて6分。駐車場はありません。自転車は店の前に3台まで。</span>
+          </address>
+
+          <div class="mt-10 bg-moss p-6 text-paper sm:p-8">
+            <p>カウンター席の予約と、豆の取り置きを受け付けています。6人以上で来られるときも、先に知らせてもらえると助かります。</p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a href="#" class="bg-paper px-5 py-2.5 text-sm font-bold text-moss underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper">予約・取り置きを相談する</a>
+              <a href="#" class="border border-paper px-5 py-2.5 text-sm font-bold text-paper underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper">そのほかの問い合わせ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mx-auto max-w-6xl border-t border-ink/30 px-5 py-8 text-sm sm:px-8">
+    <p class="font-mincho text-lg font-bold tracking-wider">半月焙煎所</p>
+    <p class="mt-2 text-sub">このサイトはポートフォリオ用のサンプルです。店舗は架空です。</p>
+  </footer>
+</body>
+</html>

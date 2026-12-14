@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUMOKA COFFEE｜自家焙煎のスペシャルティコーヒー店</title>
+  <meta name="claude:search" content="A sample landing page for a fictional specialty coffee shop, built with Tailwind CSS. Dark layout with large headings, a header that shrinks and docks on scroll, amber square buttons, a photorealistic hero image of a speckled ceramic cup of black coffee on a dark table rendered in Blender, feature cards, brewing figures, a three-item menu with prices, opening hours, and a reservation call to action. Portfolio sample; the shop is fictional.">
+  <meta name="description" content="架空のスペシャルティコーヒー店「LUMOKA COFFEE」のサンプルランディングページです。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans JP"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            crema: '#e8c9a0',
+            roast: '#b7793f',
+            husk: '#120c07',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* スクロール時のフェードイン（JSが有効なときだけ初期状態を隠す） */
+    .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: .7; } 100% { opacity: 0; transform: translateY(-14px); } }
+    .steam { animation: steam 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .steam { animation: none; opacity: .5; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body class="bg-black font-sans text-white antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-crema focus:px-4 focus:py-2 focus:text-black">本文へスキップ</a>
+
+  <!-- ヘッダー：最初は大きく、スクロールすると小さくなって上部に固定される -->
+  <header id="site-header" data-scrolled="false" class="group fixed inset-x-0 top-0 z-50 border-b border-transparent transition-colors duration-300 data-[scrolled=true]:border-roast/50 data-[scrolled=true]:bg-husk">
+    <nav class="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 transition-[height] duration-300 group-data-[scrolled=true]:h-14 sm:px-8" aria-label="メインナビゲーション">
+      <a href="#top" class="flex items-center gap-3 text-white">
+        <span class="flex h-10 w-10 items-center justify-center rounded-md border border-crema/70 transition-all duration-300 group-data-[scrolled=true]:h-8 group-data-[scrolled=true]:w-8">
+          <svg class="h-5 w-5 text-crema" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <ellipse cx="12" cy="12" rx="7" ry="10" transform="rotate(30 12 12)"/>
+            <path d="M8 5c5 4 1 9 8 14" fill="none" stroke="#120c07" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="leading-tight">
+          <span class="block text-base font-extrabold tracking-wide">LUMOKA COFFEE</span>
+          <span class="block text-xs text-neutral-300 group-data-[scrolled=true]:hidden">自家焙煎・全14席</span>
+        </span>
+      </a>
+      <div class="flex items-center gap-7">
+        <ul class="hidden items-center gap-7 text-sm text-neutral-200 sm:flex">
+          <li><a class="underline-offset-8 hover:text-crema hover:underline" href="#features">こだわり</a></li>
+          <li><a class="underline-offset-8 hover:text-crema hover:underline" href="#menu">メニュー</a></li>
+          <li><a class="underline-offset-8 hover:text-crema hover:underline" href="#hours">営業時間</a></li>
+        </ul>
+        <a href="#contact" class="rounded-md border border-crema/70 px-4 py-2 text-sm font-semibold text-crema transition hover:bg-crema hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crema">予約する</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ヒーロー -->
+    <section id="top" class="relative isolate flex min-h-screen flex-col items-center justify-center overflow-hidden px-5 pb-16 pt-32 text-center" aria-labelledby="hero-title">
+      <div class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60%_45%_at_50%_72%,rgba(183,121,63,0.38),transparent_70%)]" aria-hidden="true"></div>
+
+      <p class="reveal text-sm text-crema sm:text-base">毎朝、店内で焙煎しているコーヒー店です</p>
+      <h1 id="hero-title" class="reveal mt-5 text-5xl font-black leading-[1.1] tracking-tight sm:text-7xl lg:text-8xl" style="--d:80ms">
+        一杯に、<br class="sm:hidden">静かな集中を。
+      </h1>
+      <p class="reveal mx-auto mt-6 max-w-xl text-base leading-relaxed text-neutral-300 sm:text-xl" style="--d:160ms">
+        注文を受けてから豆を挽き、カウンターで一杯ずつ淹れます。<br class="hidden sm:inline">平日は朝8時から開けています。
+      </p>
+      <div class="reveal mt-9 flex flex-wrap items-center justify-center gap-4" style="--d:240ms">
+        <a href="#contact" class="rounded-md bg-crema px-7 py-3 text-sm font-bold text-black transition hover:bg-roast hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crema">席を予約する</a>
+        <a href="#menu" class="rounded-md border border-white/40 px-7 py-3 text-sm font-semibold text-white transition hover:border-crema hover:text-crema focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crema">メニューと価格</a>
+      </div>
+
+      <!-- カップの写真（Blenderで描画した静止画）。四辺を背景の黒に溶かす -->
+      <figure class="reveal mt-10 w-full max-w-3xl" style="--d:320ms">
+        <img src="hero.jpg" width="1600" height="1200" alt="暗い台の上に置かれた、鉄粉の斑点がある陶器のコーヒーカップとソーサー。まわりにコーヒー豆が散らばっている" class="h-auto w-full" style="-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)" loading="eager" decoding="async">
+      </figure>
+    </section>
+
+    <!-- 特徴 -->
+    <section id="features" class="bg-white px-5 py-24 text-neutral-900 sm:py-36" aria-labelledby="features-title">
+      <div class="mx-auto max-w-5xl">
+        <h2 id="features-title" class="reveal text-center text-4xl font-black leading-tight tracking-tight sm:text-6xl">
+          豆選びから抽出まで、<br>店内でやっています。
+        </h2>
+
+        <ul class="mt-16 grid gap-6 sm:mt-20 md:grid-cols-3">
+          <li class="reveal rounded-2xl bg-neutral-100 p-8 sm:p-10">
+            <svg class="h-12 w-12 text-roast" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+              <ellipse cx="24" cy="24" rx="12" ry="18" transform="rotate(30 24 24)"/>
+              <path d="M17 10c9 8 1 17 14 28"/>
+            </svg>
+            <h3 class="mt-6 text-2xl font-bold tracking-tight">単一農園の豆を5種類</h3>
+            <p class="mt-3 leading-relaxed text-neutral-600">産地と生産者がわかる豆だけを仕入れ、季節ごとに入れ替えています。</p>
+          </li>
+          <li class="reveal rounded-2xl bg-neutral-100 p-8 sm:p-10" style="--d:120ms">
+            <svg class="h-12 w-12 text-roast" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 6c2 8 10 11 10 21a10 10 0 0 1-20 0c0-5 3-7 4-11 2 2 3 4 3 6 2-4 3-9 3-16z"/>
+            </svg>
+            <h3 class="mt-6 text-2xl font-bold tracking-tight">毎朝、開店前に焙煎</h3>
+            <p class="mt-3 leading-relaxed text-neutral-600">その日の気温と湿度を見て焼き加減を変え、焙煎から7日以内の豆だけを使います。</p>
+          </li>
+          <li class="reveal rounded-2xl bg-neutral-100 p-8 sm:p-10" style="--d:240ms">
+            <svg class="h-12 w-12 text-roast" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 10h28L27 26h-6z"/>
+              <path d="M24 30v3"/>
+              <path d="M15 36h18v3a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4z"/>
+            </svg>
+            <h3 class="mt-6 text-2xl font-bold tracking-tight">ハンドドリップで約3分</h3>
+            <p class="mt-3 leading-relaxed text-neutral-600">注文を受けてから豆を挽きます。少しお待たせしますが、香りがいちばん立つ淹れ方です。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 抽出の条件 -->
+    <section class="bg-black px-5 py-24 sm:py-36" aria-labelledby="numbers-title">
+      <div class="mx-auto max-w-5xl text-center">
+        <h2 id="numbers-title" class="reveal text-4xl font-black leading-tight tracking-tight sm:text-6xl">
+          毎日、<span class="text-crema">同じ条件</span>で<br class="sm:hidden">淹れています。
+        </h2>
+        <dl class="mt-16 grid gap-12 sm:grid-cols-3 sm:gap-6">
+          <div class="reveal flex flex-col-reverse">
+            <dt class="mt-3 text-sm text-neutral-400">抽出の湯温</dt>
+            <dd class="text-6xl font-extrabold tracking-tight sm:text-7xl">92<span class="text-3xl font-semibold text-neutral-300">℃</span></dd>
+          </div>
+          <div class="reveal flex flex-col-reverse" style="--d:120ms">
+            <dt class="mt-3 text-sm text-neutral-400">一杯に使う豆</dt>
+            <dd class="text-6xl font-extrabold tracking-tight sm:text-7xl">15<span class="text-3xl font-semibold text-neutral-300">g</span></dd>
+          </div>
+          <div class="reveal flex flex-col-reverse" style="--d:240ms">
+            <dt class="mt-3 text-sm text-neutral-400">焙煎から提供まで</dt>
+            <dd class="text-6xl font-extrabold tracking-tight sm:text-7xl">7<span class="text-3xl font-semibold text-neutral-300">日以内</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- メニュー -->
+    <section id="menu" class="bg-neutral-100 px-5 py-24 text-neutral-900 sm:py-36" aria-labelledby="menu-title">
+      <div class="mx-auto max-w-5xl">
+        <h2 id="menu-title" class="reveal text-center text-4xl font-black tracking-tight sm:text-6xl">メニューは3つです。</h2>
+        <p class="reveal mx-auto mt-5 max-w-xl text-center leading-relaxed text-neutral-600" style="--d:80ms">価格はすべて税込です。豆は100gから持ち帰りもできます。</p>
+
+        <div class="mt-16 grid gap-6 md:grid-cols-3">
+          <article class="reveal flex flex-col rounded-2xl bg-white p-8 shadow-sm sm:p-10">
+            <h3 class="text-xl font-bold">ハンドドリップ</h3>
+            <p class="mt-2 text-sm leading-relaxed text-neutral-600">本日の豆から一種類を選べます。</p>
+            <p class="mt-8 text-5xl font-extrabold tracking-tight"><span class="text-2xl font-semibold">¥</span>680</p>
+            <ul class="mt-8 space-y-2 border-t border-neutral-200 pt-6 text-sm text-neutral-700">
+              <li>ホット / アイス</li>
+              <li>豆は5種類から</li>
+            </ul>
+          </article>
+
+          <article class="reveal flex flex-col rounded-2xl bg-black p-8 text-white shadow-xl sm:p-10" style="--d:120ms">
+            <p class="mb-4 w-fit rounded bg-crema px-3 py-1 text-xs font-bold text-black">いちばん人気</p>
+            <h3 class="text-xl font-bold">飲みくらべセット</h3>
+            <p class="mt-2 text-sm leading-relaxed text-neutral-300">3種類を少しずつ。違いがわかります。</p>
+            <p class="mt-8 text-5xl font-extrabold tracking-tight"><span class="text-2xl font-semibold">¥</span>1,200</p>
+            <ul class="mt-8 space-y-2 border-t border-white/20 pt-6 text-sm text-neutral-200">
+              <li>3種類 × 各80ml</li>
+              <li>味わいの解説カード付き</li>
+            </ul>
+          </article>
+
+          <article class="reveal flex flex-col rounded-2xl bg-white p-8 shadow-sm sm:p-10" style="--d:240ms">
+            <h3 class="text-xl font-bold">カフェラテ</h3>
+            <p class="mt-2 text-sm leading-relaxed text-neutral-600">深煎りの豆と、なめらかなミルク。</p>
+            <p class="mt-8 text-5xl font-extrabold tracking-tight"><span class="text-2xl font-semibold">¥</span>720</p>
+            <ul class="mt-8 space-y-2 border-t border-neutral-200 pt-6 text-sm text-neutral-700">
+              <li>ホット / アイス</li>
+              <li>オーツミルクに変更可（+¥80）</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 営業時間・アクセス -->
+    <section id="hours" class="bg-white px-5 py-24 text-neutral-900 sm:py-36" aria-labelledby="hours-title">
+      <div class="mx-auto grid max-w-5xl gap-12 md:grid-cols-2 md:items-center">
+        <div class="reveal">
+          <h2 id="hours-title" class="text-4xl font-black leading-tight tracking-tight sm:text-6xl">営業時間と<br>場所</h2>
+          <p class="mt-6 leading-relaxed text-neutral-600">全14席の小さなお店です。カウンター6席はご予約いただけます。</p>
+        </div>
+
+        <div class="reveal rounded-2xl bg-neutral-100 p-8 sm:p-10" style="--d:120ms">
+          <table class="w-full text-left">
+            <caption class="sr-only">営業時間</caption>
+            <tbody class="divide-y divide-neutral-300">
+              <tr>
+                <th scope="row" class="py-4 font-medium text-neutral-600">平日</th>
+                <td class="py-4 text-right text-lg font-bold">8:00 – 18:00</td>
+              </tr>
+              <tr>
+                <th scope="row" class="py-4 font-medium text-neutral-600">土日・祝日</th>
+                <td class="py-4 text-right text-lg font-bold">9:00 – 19:00</td>
+              </tr>
+              <tr>
+                <th scope="row" class="py-4 font-medium text-neutral-600">定休日</th>
+                <td class="py-4 text-right text-lg font-bold">水曜日</td>
+              </tr>
+            </tbody>
+          </table>
+          <address class="mt-6 border-t border-neutral-300 pt-6 text-sm not-italic leading-relaxed text-neutral-700">
+            〇〇市〇〇町1-2-3（架空）<br>
+            〇〇駅から徒歩5分
+          </address>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="relative isolate overflow-hidden bg-black px-5 py-28 text-center sm:py-40" aria-labelledby="cta-title">
+      <div class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(50%_60%_at_50%_100%,rgba(183,121,63,0.4),transparent_70%)]" aria-hidden="true"></div>
+      <h2 id="cta-title" class="reveal text-4xl font-black leading-tight tracking-tight sm:text-7xl">席のご予約は<br class="sm:hidden">こちらから。</h2>
+      <p class="reveal mx-auto mt-6 max-w-lg leading-relaxed text-neutral-300 sm:text-lg" style="--d:80ms">カウンター席の予約、貸切や豆の取り置きのご相談を受け付けています。</p>
+      <div class="reveal mt-10 flex flex-wrap items-center justify-center gap-4" style="--d:160ms">
+        <a href="#" class="rounded-md bg-crema px-8 py-3.5 text-sm font-bold text-black transition hover:bg-roast hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crema">席を予約する</a>
+        <a href="#" class="rounded-md border border-white/40 px-8 py-3.5 text-sm font-semibold text-white transition hover:border-crema hover:text-crema focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crema">お問い合わせ</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-black px-5 py-10 text-center text-xs leading-relaxed text-neutral-400">
+    <p class="text-sm font-extrabold tracking-wide text-neutral-200">LUMOKA COFFEE</p>
+    <p class="mt-3">このサイトはポートフォリオ用のサンプルです。店舗は架空です。</p>
+  </footer>
+
+  <!-- ヘッダーの縮小と、スクロール時のフェードイン -->
+  <script>
+    (function () {
+      var header = document.getElementById('site-header');
+      function onScroll() {
+        header.setAttribute('data-scrolled', window.scrollY > 40 ? 'true' : 'false');
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+      items.forEach(function (el) { observer.observe(el); });
+    })();
+  </script>
+
+</body>
+</html>
