@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ヘアサロン うすらび｜席はふたつ、一日六人までの美容室</title>
+<meta name="description" content="住宅街にある、席が2つだけの小さな美容室。一人ひとりに90分をとり、最初から最後まで同じ美容師が担当します（ポートフォリオ用サンプル）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { kinari: '#f4f0e4', shiro: '#fbf9f2', sage: '#a9b59a', sagepale: '#dfe5d5', moss: '#46553f', sumi: '#2c302a', tsuchi: '#8a5a3c' },
+        fontFamily: {
+          sans: ['"Noto Sans JP"', 'sans-serif'],
+          mincho: ['"Shippori Mincho"', '"Noto Serif JP"', 'serif']
+        }
+      }
+    }
+  }
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { overflow-x: clip; }
+  .tate { writing-mode: vertical-rl; text-orientation: upright; }
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .9s ease, transform .9s ease; }
+  .js .reveal.is-in { opacity: 1; transform: none; }
+  .leader { flex: 1; border-bottom: 1px dotted #46553f; margin: 0 .75rem; transform: translateY(-.35em); min-width: 1rem; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+  }
+</style>
+</head>
+<body class="font-sans text-sumi bg-kinari antialiased text-[15px] leading-loose">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2">本文へ移動</a>
+
+<header class="max-w-6xl mx-auto px-6 sm:px-10 py-6 flex items-center justify-between relative z-30">
+  <a href="#" class="font-mincho text-xl tracking-[.25em] flex items-baseline gap-3" aria-label="ヘアサロン うすらび トップへ">
+    うすらび<span class="text-[11px] tracking-[.2em] font-sans text-moss">ヘアサロン</span>
+  </a>
+  <nav class="hidden md:flex items-center gap-9 text-sm tracking-widest" aria-label="メインメニュー">
+    <a href="#concept" class="hover:text-tsuchi">コンセプト</a>
+    <a href="#menu" class="hover:text-tsuchi">メニュー</a>
+    <a href="#first" class="hover:text-tsuchi">初めての方へ</a>
+    <a href="#staff" class="hover:text-tsuchi">スタッフ</a>
+    <a href="#access" class="hover:text-tsuchi">アクセス</a>
+    <a href="#reserve" class="border border-moss text-moss px-5 py-2 hover:bg-moss hover:text-shiro transition-colors">予約する</a>
+  </nav>
+  <button id="menuBtn" type="button" class="md:hidden w-11 h-11 -mr-2 flex flex-col items-center justify-center gap-[7px] focus:outline-none focus-visible:ring-1 focus-visible:ring-moss" aria-controls="mobileMenu" aria-expanded="false" aria-label="メニューを開く">
+    <span class="block w-7 h-px bg-sumi" aria-hidden="true"></span>
+    <span class="block w-7 h-px bg-sumi" aria-hidden="true"></span>
+  </button>
+  <nav id="mobileMenu" class="hidden md:hidden absolute top-full inset-x-0 bg-shiro border-y border-moss/30 px-6 py-2 font-mincho text-lg tracking-widest" aria-label="モバイルメニュー">
+    <ul class="divide-y divide-moss/20">
+      <li><a href="#concept" class="block py-4">コンセプト</a></li>
+      <li><a href="#menu" class="block py-4">メニューと料金</a></li>
+      <li><a href="#first" class="block py-4">初めての方へ</a></li>
+      <li><a href="#staff" class="block py-4">スタッフ</a></li>
+      <li><a href="#access" class="block py-4">アクセス</a></li>
+      <li><a href="#reserve" class="block py-4 text-tsuchi">予約する</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ファーストビュー -->
+<section class="max-w-6xl mx-auto px-6 sm:px-10 pt-6 pb-20 md:pb-28 grid md:grid-cols-12 gap-8 items-center" aria-labelledby="hero-h">
+  <div class="md:col-span-7 relative">
+    <!-- 窓辺のイラスト -->
+    <svg viewBox="0 0 560 640" class="w-full h-auto max-h-[78vh]" role="img" aria-label="アーチ形の窓から薄い日が差す店内。鏡と椅子がひとつ、窓辺に枝ものの花瓶が置かれているイラスト">
+      <path d="M40 640V250C40 118 148 20 280 20s240 98 240 230v390z" fill="#dfe5d5"/>
+      <circle cx="380" cy="190" r="74" fill="#fbf9f2"/>
+      <path d="M40 470h480v170H40z" fill="#a9b59a"/>
+      <!-- 鏡 -->
+      <rect x="110" y="210" width="130" height="230" rx="65" fill="#fbf9f2" stroke="#46553f" stroke-width="2"/>
+      <path d="M140 300c14-30 40-50 66-56" fill="none" stroke="#dfe5d5" stroke-width="6" stroke-linecap="round"/>
+      <!-- 椅子 -->
+      <g fill="none" stroke="#46553f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M150 470c0-34 20-52 52-52s52 18 52 52v26H150z" fill="#8a5a3c" stroke="none"/>
+        <path d="M138 496h128v20H138z" fill="#8a5a3c" stroke="none"/>
+        <path d="M202 516v60M162 590h80"/>
+      </g>
+      <!-- 花瓶と枝 -->
+      <g fill="none" stroke="#46553f" stroke-width="2.5" stroke-linecap="round">
+        <path d="M400 470c-12-20-12-46 0-60h44c12 14 12 40 0 60z" fill="#fbf9f2"/>
+        <path d="M420 410c-4-60-30-90-20-150M420 410c6-50 40-70 46-120M412 330c-20-8-30-24-34-40M440 340c16-4 30-16 36-30"/>
+      </g>
+      <g fill="#46553f">
+        <ellipse cx="398" cy="254" rx="7" ry="13" transform="rotate(-20 398 254)"/>
+        <ellipse cx="468" cy="284" rx="7" ry="13" transform="rotate(24 468 284)"/>
+        <ellipse cx="374" cy="286" rx="6" ry="11" transform="rotate(-40 374 286)"/>
+        <ellipse cx="480" cy="306" rx="6" ry="11" transform="rotate(50 480 306)"/>
+        <ellipse cx="408" cy="300" rx="6" ry="11" transform="rotate(30 408 300)"/>
+        <ellipse cx="450" cy="318" rx="6" ry="11" transform="rotate(-30 450 318)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="md:col-span-5 md:pb-10">
+    <div class="flex justify-start md:justify-end mb-10 md:mb-16">
+      <h1 id="hero-h" class="tate font-mincho font-medium text-[2.6rem] sm:text-6xl leading-[1.5] tracking-[.18em] whitespace-nowrap">
+        席はふたつ。<br>一日、六人まで。
+      </h1>
+    </div>
+    <p class="max-w-sm md:ml-auto">
+      美容師ふたりで営む、住宅街の小さな美容室です。お一人に90分。シャンプーから仕上げまで、同じ手が担当します。
+    </p>
+    <p class="mt-8 md:text-right">
+      <a href="#reserve" class="inline-block border-b border-sumi pb-1 font-mincho text-lg tracking-widest hover:text-tsuchi hover:border-tsuchi">空いている日を見る</a>
+    </p>
+  </div>
+</section>
+
+<!-- コンセプト -->
+<section id="concept" class="bg-shiro py-24 sm:py-36" aria-labelledby="concept-h">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10 grid md:grid-cols-12 gap-10">
+    <h2 id="concept-h" class="reveal md:col-span-4 font-mincho text-3xl sm:text-4xl leading-relaxed tracking-wider">急がない、<br>という約束。</h2>
+    <div class="md:col-span-7 md:col-start-6 space-y-7">
+      <p class="reveal">以前勤めていた店では、1日に14人の髪を切っていました。隣の席でカラーを塗り、戻ってきてドライヤーをあてる。手は動いているのに、お客さまの話は半分しか聞けていない。それがずっと気になっていました。</p>
+      <p class="reveal">うすらびでは、予約を1日6人までにしています。席が2つなので、店内にいるお客さまは多くてもふたり。待ち時間はなく、途中で担当が替わることもありません。</p>
+      <p class="reveal">そのぶん、乾かすだけで形になるカットに時間を使います。朝の支度が5分で済んだ、次の来店まで3か月もった。そう言ってもらえる髪型を、毎回の目標にしています。</p>
+      <dl class="reveal grid grid-cols-3 border-t border-moss/40 pt-8 font-mincho text-center">
+        <div><dt class="text-sm font-sans text-moss">席の数</dt><dd class="text-4xl mt-2">2<span class="text-base ml-1">席</span></dd></div>
+        <div class="border-x border-moss/40"><dt class="text-sm font-sans text-moss">1日の予約</dt><dd class="text-4xl mt-2">6<span class="text-base ml-1">人まで</span></dd></div>
+        <div><dt class="text-sm font-sans text-moss">お一人の時間</dt><dd class="text-4xl mt-2">90<span class="text-base ml-1">分〜</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- メニューと料金 -->
+<section id="menu" class="py-24 sm:py-36" aria-labelledby="menu-h">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10">
+    <div class="reveal text-center">
+      <h2 id="menu-h" class="font-mincho text-3xl sm:text-4xl tracking-wider">メニューと料金</h2>
+      <p class="mt-5 text-moss">すべて税込み。シャンプーとブローの料金を含みます。</p>
+    </div>
+    <div class="mt-16 grid md:grid-cols-2 gap-x-20 gap-y-14">
+      <div class="reveal">
+        <h3 class="font-mincho text-xl tracking-widest border-b border-moss pb-3">カット</h3>
+        <ul class="mt-5 space-y-4">
+          <li class="flex items-baseline"><span>カット</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">5,500円</span></li>
+          <li class="flex items-baseline"><span>前髪カット</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">1,100円</span></li>
+          <li class="flex items-baseline"><span>学生カット（高校生まで）</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">3,850円</span></li>
+          <li class="flex items-baseline"><span>こどもカット（小学生まで）</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">2,750円</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3 class="font-mincho text-xl tracking-widest border-b border-moss pb-3">カラー</h3>
+        <ul class="mt-5 space-y-4">
+          <li class="flex items-baseline"><span>カット＋カラー</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">12,100円</span></li>
+          <li class="flex items-baseline"><span>根元染め（リタッチ）</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">5,500円</span></li>
+          <li class="flex items-baseline"><span>ヘナ（植物染め）</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">7,700円</span></li>
+        </ul>
+        <p class="mt-4 text-sm text-moss">肩より長い方は＋1,100円。しみやすい方には、頭皮につけない塗り方をします。</p>
+      </div>
+      <div class="reveal">
+        <h3 class="font-mincho text-xl tracking-widest border-b border-moss pb-3">パーマ・縮毛矯正</h3>
+        <ul class="mt-5 space-y-4">
+          <li class="flex items-baseline"><span>カット＋パーマ</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">13,200円</span></li>
+          <li class="flex items-baseline"><span>カット＋縮毛矯正</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">19,800円</span></li>
+          <li class="flex items-baseline"><span>前髪だけの矯正</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">4,400円</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3 class="font-mincho text-xl tracking-widest border-b border-moss pb-3">ケア</h3>
+        <ul class="mt-5 space-y-4">
+          <li class="flex items-baseline"><span>ヘッドスパ（30分）</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">3,850円</span></li>
+          <li class="flex items-baseline"><span>トリートメント</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">3,300円</span></li>
+          <li class="flex items-baseline"><span>シャンプー・ブロー</span><span class="leader" aria-hidden="true"></span><span class="font-mincho text-lg">2,750円</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="reveal mt-14 text-center text-sm text-moss">お支払いは、現金・クレジットカード・QRコード決済が使えます。</p>
+  </div>
+</section>
+
+<!-- 初めての方へ -->
+<section id="first" class="bg-moss text-shiro py-24 sm:py-36" aria-labelledby="first-h">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10">
+    <div class="reveal md:flex md:items-end md:justify-between gap-10">
+      <h2 id="first-h" class="font-mincho text-3xl sm:text-4xl tracking-wider">初めての方へ</h2>
+      <p class="mt-5 md:mt-0 max-w-md text-shiro/90">初回は、いつもより30分長く時間をとっています。料金は変わりません。</p>
+    </div>
+    <ol class="mt-16 grid md:grid-cols-3 gap-12 md:gap-10">
+      <li class="reveal border-t border-shiro/40 pt-7">
+        <p class="font-mincho text-5xl text-sage" aria-hidden="true">一</p>
+        <h3 class="font-mincho text-xl tracking-wider mt-5">最初の15分は、話すだけ</h3>
+        <p class="mt-4 text-shiro/90">鏡の前に座る前に、テーブルでお茶を飲みながら伺います。朝の支度にかけられる時間、結ぶかどうか、前の美容室で困ったこと。写真は、あってもなくても大丈夫です。</p>
+      </li>
+      <li class="reveal border-t border-shiro/40 pt-7">
+        <p class="font-mincho text-5xl text-sage" aria-hidden="true">二</p>
+        <h3 class="font-mincho text-xl tracking-wider mt-5">できないことは、先に伝えます</h3>
+        <p class="mt-4 text-shiro/90">髪の傷みやくせによっては、希望どおりにならないことがあります。その場合は切る前に理由を話し、近い形を2つほど提案します。料金も、始める前に合計をお知らせします。</p>
+      </li>
+      <li class="reveal border-t border-shiro/40 pt-7">
+        <p class="font-mincho text-5xl text-sage" aria-hidden="true">三</p>
+        <h3 class="font-mincho text-xl tracking-wider mt-5">10日以内のお直しは無料</h3>
+        <p class="mt-4 text-shiro/90">家で乾かしてみたら前髪が重かった、はねる場所があった。そんなときは、10日以内なら無料で整えます。遠慮なく連絡してください。</p>
+      </li>
+    </ol>
+    <ul class="reveal mt-16 grid sm:grid-cols-3 gap-px bg-shiro/30 border border-shiro/30 text-center text-sm">
+      <li class="bg-moss px-4 py-6">お子さま連れ歓迎<br><span class="text-shiro/85">絵本と小さな椅子があります</span></li>
+      <li class="bg-moss px-4 py-6">店の前に駐車場2台<br><span class="text-shiro/85">予約のときにお知らせください</span></li>
+      <li class="bg-moss px-4 py-6">飲みものは3種類<br><span class="text-shiro/85">ほうじ茶・コーヒー・りんごジュース</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- スタッフ -->
+<section id="staff" class="bg-shiro py-24 sm:py-36" aria-labelledby="staff-h">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10">
+    <h2 id="staff-h" class="reveal font-mincho text-3xl sm:text-4xl tracking-wider text-center">スタッフ</h2>
+    <div class="mt-16 grid md:grid-cols-2 gap-16 md:gap-12">
+      <article class="reveal flex flex-col sm:flex-row gap-7">
+        <svg viewBox="0 0 160 200" class="w-36 sm:w-40 shrink-0 h-auto" role="img" aria-label="店主のイラスト。肩までのボブヘアで、生成りのエプロンをつけている">
+          <path d="M0 200V80C0 36 36 0 80 0s80 36 80 80v120z" fill="#dfe5d5"/>
+          <path d="M30 200c2-34 22-52 50-52s48 18 50 52z" fill="#fbf9f2" stroke="#46553f" stroke-width="2"/>
+          <path d="M66 150v50M94 150v50" stroke="#46553f" stroke-width="2"/>
+          <path d="M44 96c-4-44 12-64 36-64s40 20 36 64c0 14-2 26-6 34H50c-4-8-6-20-6-34z" fill="#2c302a"/>
+          <ellipse cx="80" cy="96" rx="27" ry="32" fill="#f3e3d3"/>
+          <path d="M53 88c6-20 20-28 40-26 8 6 12 14 14 26-16 0-30-6-38-16-4 8-10 13-16 16z" fill="#2c302a"/>
+          <path d="M72 110c5 4 11 4 16 0" fill="none" stroke="#2c302a" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="70" cy="98" r="2" fill="#2c302a"/><circle cx="90" cy="98" r="2" fill="#2c302a"/>
+        </svg>
+        <div>
+          <p class="text-sm text-moss">店主・美容師歴18年</p>
+          <h3 class="font-mincho text-2xl tracking-widest mt-1">みどり</h3>
+          <p class="mt-4">得意なのは、くせ毛を活かしたショートとボブ。自分もくせが強く、雨の日の髪に30年悩んできました。休みの日は、畑でじゃがいもと枝豆を育てています。</p>
+          <p class="mt-3 text-sm text-moss">担当：カット／ヘナ／縮毛矯正</p>
+        </div>
+      </article>
+      <article class="reveal flex flex-col sm:flex-row gap-7 md:mt-20">
+        <svg viewBox="0 0 160 200" class="w-36 sm:w-40 shrink-0 h-auto" role="img" aria-label="スタッフのイラスト。短い髪に丸い眼鏡で、こげ茶のシャツを着ている">
+          <path d="M0 200V80C0 36 36 0 80 0s80 36 80 80v120z" fill="#eadfce"/>
+          <path d="M28 200c2-34 22-52 52-52s50 18 52 52z" fill="#8a5a3c"/>
+          <path d="M68 148l12 16 12-16" fill="#fbf9f2"/>
+          <ellipse cx="80" cy="96" rx="27" ry="32" fill="#f3e3d3"/>
+          <path d="M52 92c-2-26 10-40 28-40s30 14 28 40c-6-12-14-20-28-20s-22 8-28 20z" fill="#2c302a"/>
+          <g fill="none" stroke="#2c302a" stroke-width="2"><circle cx="69" cy="98" r="8"/><circle cx="91" cy="98" r="8"/><path d="M77 98h6"/></g>
+          <path d="M73 114c4 3 10 3 14 0" fill="none" stroke="#2c302a" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <p class="text-sm text-moss">美容師歴9年</p>
+          <h3 class="font-mincho text-2xl tracking-widest mt-1">わたる</h3>
+          <p class="mt-4">メンズカットと、白髪をぼかすカラーを担当しています。口数は少ないほうなので、静かに過ごしたい方からの指名が多めです。ヘッドスパの手は大きめ。</p>
+          <p class="mt-3 text-sm text-moss">担当：カット／カラー／パーマ／ヘッドスパ</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section id="access" class="py-24 sm:py-36" aria-labelledby="access-h">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10 grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+    <div class="reveal">
+      <h2 id="access-h" class="font-mincho text-3xl sm:text-4xl tracking-wider">アクセス</h2>
+      <dl class="mt-10 border-t border-moss/40">
+        <div class="flex gap-6 border-b border-moss/40 py-4"><dt class="w-20 shrink-0 text-moss">住所</dt><dd>〇〇市〇〇町1-2-3（架空）</dd></div>
+        <div class="flex gap-6 border-b border-moss/40 py-4"><dt class="w-20 shrink-0 text-moss">道順</dt><dd>〇〇駅 北口から歩いて7分。パン屋の角を右に曲がり、3軒目の白い平屋です。</dd></div>
+        <div class="flex gap-6 border-b border-moss/40 py-4"><dt class="w-20 shrink-0 text-moss">営業時間</dt><dd>9:30〜18:30<br><span class="text-sm">最終受付　カット 17:00／カラー・パーマ 16:00</span></dd></div>
+        <div class="flex gap-6 border-b border-moss/40 py-4"><dt class="w-20 shrink-0 text-moss">定休日</dt><dd>月曜・第3火曜</dd></div>
+        <div class="flex gap-6 border-b border-moss/40 py-4"><dt class="w-20 shrink-0 text-moss">駐車場</dt><dd>店の前に2台（無料）</dd></div>
+      </dl>
+    </div>
+    <!-- 地図の代わりの図 -->
+    <div class="reveal relative aspect-[4/3] bg-sagepale border border-moss/40 overflow-hidden" role="img" aria-label="地図の表示位置（サンプルのため実際の地図ではありません）。駅の北口から店までの道順を示す略図">
+      <svg viewBox="0 0 400 300" class="absolute inset-0 w-full h-full" aria-hidden="true">
+        <g stroke="#fbf9f2" stroke-width="16" fill="none" stroke-linecap="round">
+          <path d="M-10 240h420M110 310V-10M290 310V120M110 120h300M-10 60h130"/>
+        </g>
+        <path d="M110 240V120h150" stroke="#8a5a3c" stroke-width="3" stroke-dasharray="2 9" fill="none" stroke-linecap="round"/>
+        <rect x="62" y="252" width="96" height="34" fill="#46553f"/>
+        <text x="110" y="274" text-anchor="middle" fill="#fbf9f2" font-size="14">〇〇駅 北口</text>
+        <rect x="122" y="92" width="18" height="18" fill="#fbf9f2" stroke="#46553f"/>
+        <text x="146" y="106" fill="#46553f" font-size="12">パン屋</text>
+        <circle cx="264" cy="120" r="9" fill="#8a5a3c"/>
+        <text x="264" y="100" text-anchor="middle" fill="#2c302a" font-size="15">うすらび</text>
+      </svg>
+      <p class="absolute right-3 bottom-2 text-xs text-moss bg-shiro/90 px-2 py-0.5">地図（サンプルの略図）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 予約 -->
+<section id="reserve" class="bg-sagepale py-24 sm:py-32" aria-labelledby="reserve-h">
+  <div class="reveal max-w-2xl mx-auto px-6 sm:px-10 text-center">
+    <h2 id="reserve-h" class="font-mincho text-3xl sm:text-4xl leading-relaxed tracking-wider">ご予約は、2か月先まで<br class="sm:hidden">受け付けています。</h2>
+    <p class="mt-7">土曜日は2週間前には埋まることが多いです。平日の10時と14時は、比較的とりやすくなっています。</p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#" class="bg-moss text-shiro font-mincho text-lg tracking-widest px-10 py-4 hover:bg-sumi transition-colors">Webで予約する</a>
+      <a href="#" class="border border-moss text-moss font-mincho text-lg tracking-widest px-10 py-4 hover:bg-shiro transition-colors">LINEで相談する</a>
+    </div>
+    <p class="mt-7 text-sm text-moss">キャンセルは前日の18時までにお知らせください。キャンセル料はいただいていません。</p>
+  </div>
+</section>
+</main>
+
+<footer class="bg-shiro">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10 py-12 flex flex-col sm:flex-row gap-4 sm:items-end sm:justify-between text-sm">
+    <p class="font-mincho text-xl tracking-[.25em]">うすらび</p>
+    <p class="text-moss">〇〇市〇〇町1-2-3（架空）／9:30〜18:30／月曜・第3火曜定休</p>
+  </div>
+  <p class="border-t border-moss/30 px-6 py-5 text-center text-xs text-moss">このサイトはポートフォリオ用のサンプルです。会社・店舗・人物はすべて架空です。</p>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var menu = document.getElementById('mobileMenu');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+    }
+    btn.addEventListener('click', function () { setMenu(menu.classList.contains('hidden')); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+    var items = document.querySelectorAll('.reveal');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

@@ -21,3 +21,6 @@
 |---|---|---|
 | [LUMOKA COFFEE](https://harapeco2004.github.io/ai-writing-samples/sample_cafe/)（[コード](sample_cafe/)） | 黒基調のコーヒー店LP。スクロールで縮む固定ヘッダー、Blenderで描画したカップの画像 | HTML、Tailwind CSS、JavaScript、Blender（Python） |
 | [半月焙煎所](https://harapeco2004.github.io/ai-writing-samples/sample_roastery/)（[コード](sample_roastery/)） | 小さな焙煎所のLP。明朝体と縦書きを使った誌面風のレイアウト、今月の豆と値段表 | HTML、Tailwind CSS |
+| [トイアワ](https://harapeco2004.github.io/ai-writing-samples/sample_saas/)（[コード](sample_saas/)） | お店向けAIチャットサービスのLP。青とピンクの配色、CSSで描いたスマホ画面、料金表、開閉式のよくある質問 | HTML、Tailwind CSS、JavaScript |
+| [ミナト坂ロジ 求人](https://harapeco2004.github.io/ai-writing-samples/sample_recruit/)（[コード](sample_recruit/)） | 物流センターの採用LP。1日の流れ、給与・待遇の表、応募フォーム（見た目のみ）、スマホの固定応募ボタン | HTML、Tailwind CSS、JavaScript |
+| [ヘアサロン うすらび](https://harapeco2004.github.io/ai-writing-samples/sample_salon/)（[コード](sample_salon/)） | 小さな美容室のLP。縦書きの見出し、メニューと料金、初めての方へ、アクセスの略図 | HTML、Tailwind CSS |

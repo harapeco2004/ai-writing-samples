@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>倉庫スタッフ募集｜ミナト坂ロジ 第2物流センター</title>
+<meta name="description" content="日用品を扱う倉庫でのピッキング・検品・梱包のお仕事。時給1,250円から、週3日・1日4時間から働けます（ポートフォリオ用サンプル）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { cream: '#fff7ea', paper: '#fffdf8', mikan: '#d9541e', mikanlight: '#ffe3cc', kogecha: '#3a2a20', wakaba: '#2f7a5b', wakabalight: '#dcefe2', tamago: '#ffd166' },
+        fontFamily: {
+          sans: ['"Noto Sans JP"', 'sans-serif'],
+          maru: ['"Zen Maru Gothic"', '"Noto Sans JP"', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { overflow-x: clip; }
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.is-in { opacity: 1; transform: none; }
+  .marker { background: linear-gradient(transparent 62%, #ffd166 62%); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+  }
+</style>
+</head>
+<body class="font-sans text-kogecha bg-cream antialiased pb-20 md:pb-0">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded">本文へ移動</a>
+
+<header class="sticky top-0 z-40 bg-cream/95 border-b-2 border-kogecha/10">
+  <div class="max-w-5xl mx-auto px-5 h-[68px] flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5" aria-label="ミナト坂ロジ 採用サイト トップへ">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#d9541e"/><path d="M8 26V14l6 7 5-9 5 9 6-7v12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="leading-tight">
+        <span class="block font-maru font-black text-lg">ミナト坂ロジ</span>
+        <span class="block text-[11px] font-medium">第2物流センター 採用案内</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-bold" aria-label="メインメニュー">
+      <a href="#shigoto" class="hover:text-mikan">仕事内容</a>
+      <a href="#ichinichi" class="hover:text-mikan">1日の流れ</a>
+      <a href="#taigu" class="hover:text-mikan">給与・待遇</a>
+      <a href="#koe" class="hover:text-mikan">先輩の声</a>
+      <a href="#oubo" class="bg-mikan text-white rounded-full px-5 py-2.5 hover:bg-kogecha transition-colors">応募する</a>
+    </nav>
+    <button id="menuBtn" type="button" class="md:hidden w-11 h-11 -mr-2 flex items-center justify-center rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-mikan" aria-controls="mobileMenu" aria-expanded="false" aria-label="メニューを開く">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#3a2a20" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h18M4 13h18M4 18h18"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-cream border-t-2 border-kogecha/10 px-5 pb-4 font-bold" aria-label="モバイルメニュー">
+    <ul class="divide-y divide-kogecha/10">
+      <li><a href="#shigoto" class="block py-3.5">仕事内容</a></li>
+      <li><a href="#ichinichi" class="block py-3.5">1日の流れ</a></li>
+      <li><a href="#taigu" class="block py-3.5">給与・待遇</a></li>
+      <li><a href="#koe" class="block py-3.5">先輩の声</a></li>
+      <li><a href="#nagare" class="block py-3.5">応募の流れ</a></li>
+      <li><a href="#oubo" class="block py-3.5 text-mikan">応募フォームへ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- キャッチ -->
+<section class="max-w-5xl mx-auto px-5 pt-10 md:pt-16 pb-14 grid md:grid-cols-2 gap-10 items-center" aria-labelledby="catch-h">
+  <div>
+    <p class="inline-flex items-center gap-2 bg-wakabalight text-wakaba font-bold text-sm rounded-full px-4 py-1.5">
+      <span class="w-2 h-2 rounded-full bg-wakaba" aria-hidden="true"></span>倉庫スタッフ募集中（パート・正社員）
+    </p>
+    <h1 id="catch-h" class="font-maru font-black text-[1.9rem] sm:text-5xl md:text-4xl lg:text-5xl leading-[1.4] sm:leading-[1.4] md:leading-[1.45] lg:leading-[1.4] mt-5">
+      運ぶのは、<br><span class="marker">洗剤とティッシュ。</span><br>夕方6時には、<br><span class="whitespace-nowrap">家に向かっています。</span>
+    </h1>
+    <p class="mt-6 leading-loose">
+      ドラッグストアに届ける日用品を、棚から集めて箱に詰める仕事です。いま働いている46人のうち、31人は倉庫の仕事がはじめてでした。
+    </p>
+    <ul class="mt-7 grid grid-cols-3 gap-3 text-center">
+      <li class="bg-paper border-2 border-kogecha rounded-2xl py-4 px-1">
+        <span class="block text-xs font-bold">時給</span>
+        <span class="block font-maru font-black text-xl sm:text-2xl text-mikan mt-1">1,250<span class="text-sm">円〜</span></span>
+      </li>
+      <li class="bg-paper border-2 border-kogecha rounded-2xl py-4 px-1">
+        <span class="block text-xs font-bold">勤務</span>
+        <span class="block font-maru font-black text-xl sm:text-2xl text-mikan mt-1">週3<span class="text-sm">日〜</span></span>
+      </li>
+      <li class="bg-paper border-2 border-kogecha rounded-2xl py-4 px-1">
+        <span class="block text-xs font-bold">残業（月平均）</span>
+        <span class="block font-maru font-black text-xl sm:text-2xl text-mikan mt-1">6<span class="text-sm">時間</span></span>
+      </li>
+    </ul>
+    <a href="#oubo" class="hidden md:inline-flex mt-8 items-center gap-3 bg-mikan text-white font-maru font-black text-lg rounded-full px-9 py-4 shadow-[0_5px_0_#3a2a20] hover:translate-y-[2px] hover:shadow-[0_3px_0_#3a2a20] transition-all">
+      1分で応募する（履歴書はいりません）
+    </a>
+  </div>
+
+  <!-- イラスト：倉庫と台車 -->
+  <div class="relative">
+    <svg viewBox="0 0 480 420" class="w-full h-auto" role="img" aria-label="倉庫の棚の前で、箱をのせた台車を押すスタッフのイラスト">
+      <circle cx="250" cy="200" r="190" fill="#ffe3cc"/>
+      <circle cx="395" cy="70" r="34" fill="#ffd166"/>
+      <!-- 棚 -->
+      <g stroke="#3a2a20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M70 90v260M250 90v260M70 170h180M70 255h180M70 350h180" fill="none"/>
+        <rect x="88" y="120" width="52" height="48" rx="5" fill="#fffdf8"/>
+        <rect x="150" y="104" width="78" height="64" rx="5" fill="#d9541e"/>
+        <rect x="86" y="197" width="70" height="56" rx="5" fill="#2f7a5b"/>
+        <rect x="170" y="212" width="58" height="41" rx="5" fill="#fffdf8"/>
+        <rect x="92" y="296" width="46" height="52" rx="5" fill="#ffd166"/>
+        <rect x="150" y="282" width="84" height="66" rx="5" fill="#fffdf8"/>
+      </g>
+      <!-- 台車 -->
+      <g stroke="#3a2a20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M278 356h130M408 356V250" fill="none"/>
+        <rect x="290" y="296" width="62" height="58" rx="5" fill="#fffdf8"/>
+        <rect x="300" y="250" width="42" height="44" rx="5" fill="#d9541e"/>
+        <circle cx="300" cy="376" r="11" fill="#fffdf8"/>
+        <circle cx="390" cy="376" r="11" fill="#fffdf8"/>
+      </g>
+      <!-- スタッフ -->
+      <g stroke="#3a2a20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M436 258c-14 0-24 10-24 26v52h48v-52c0-16-10-26-24-26z" fill="#2f7a5b"/>
+        <path d="M420 336v48M452 336v48" fill="none"/>
+        <path d="M416 286l-8-22" fill="none"/>
+        <circle cx="436" cy="222" r="27" fill="#ffe9d6"/>
+        <path d="M409 216c2-20 14-28 28-28s26 9 26 26c-18 2-34-2-42-10-3 6-7 10-12 12z" fill="#3a2a20"/>
+        <path d="M427 230c5 5 12 5 17 0" fill="none" stroke-width="4"/>
+      </g>
+      <path d="M40 388h420" stroke="#3a2a20" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <p class="relative -mt-3 sm:mt-0 sm:absolute sm:left-2 sm:bottom-6 bg-paper border-2 border-kogecha rounded-2xl rounded-bl-none px-4 py-2.5 text-sm font-bold shadow-[4px_4px_0_#3a2a20]">1箱はいちばん重くて約12kg。<br>それより重いものは台車で運びます。</p>
+  </div>
+</section>
+
+<!-- 仕事内容 -->
+<section id="shigoto" class="bg-paper border-y-2 border-kogecha/10 py-16 sm:py-24" aria-labelledby="shigoto-h">
+  <div class="max-w-5xl mx-auto px-5">
+    <div class="reveal">
+      <h2 id="shigoto-h" class="font-maru font-black text-3xl sm:text-4xl">仕事内容</h2>
+      <p class="mt-4 leading-loose max-w-2xl">仕事は大きく3つ。入社して最初の2週間は「ピッキング」だけを覚えます。ほかの作業は、慣れてから順番に。</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <article class="reveal bg-cream rounded-3xl border-2 border-kogecha p-7">
+        <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="16" fill="#ffe3cc"/><g fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="14" width="24" height="36" rx="4" fill="#fffdf8"/><path d="M26 24h12M26 31h12M26 38h7"/></g></svg>
+        <h3 class="font-maru font-black text-xl mt-5">ピッキング</h3>
+        <p class="mt-3 leading-loose text-[15px]">手持ちの端末に出てくる棚番号のとおりに、商品を集めてカートに入れます。端末が次の棚まで案内するので、場所を暗記する必要はありません。</p>
+      </article>
+      <article class="reveal bg-cream rounded-3xl border-2 border-kogecha p-7">
+        <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="16" fill="#dcefe2"/><g fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="29" cy="29" r="12" fill="#fffdf8"/><path d="M38 38l10 10M24 29l4 4 7-8"/></g></svg>
+        <h3 class="font-maru font-black text-xl mt-5">検品</h3>
+        <p class="mt-3 leading-loose text-[15px]">集めた商品のバーコードを読み取り、数と種類が合っているかを確かめます。違っていると音が鳴るので、見落としにくい仕組みです。</p>
+      </article>
+      <article class="reveal bg-cream rounded-3xl border-2 border-kogecha p-7">
+        <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="16" fill="#fff0bf"/><g fill="none" stroke="#3a2a20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 26l18-9 18 9v18l-18 9-18-9z" fill="#fffdf8"/><path d="M14 26l18 9 18-9M32 35v18"/></g></svg>
+        <h3 class="font-maru font-black text-xl mt-5">梱包・出荷準備</h3>
+        <p class="mt-3 leading-loose text-[15px]">商品を段ボールに詰めて、送り状を貼ります。店舗ごとのカゴ台車に積んだら完了。トラックへの積み込みはドライバーが行います。</p>
+      </article>
+    </div>
+    <p class="reveal mt-8 bg-wakabalight rounded-2xl px-6 py-5 leading-loose text-[15px]"><b>倉庫の中について：</b>空調があり、夏は26℃前後、冬は18℃前後です。歩く距離は1日で8,000〜10,000歩ほど。安全靴と制服は無料でお貸しします。</p>
+  </div>
+</section>
+
+<!-- 1日の流れ -->
+<section id="ichinichi" class="py-16 sm:py-24" aria-labelledby="ichinichi-h">
+  <div class="max-w-3xl mx-auto px-5">
+    <div class="reveal">
+      <h2 id="ichinichi-h" class="font-maru font-black text-3xl sm:text-4xl">1日の流れ</h2>
+      <p class="mt-4 leading-loose">フルタイム（9:00〜18:00）で働くスタッフの、ある火曜日です。パートの方は、このうち4時間から選べます。</p>
+    </div>
+    <ol class="mt-10 relative border-l-4 border-dotted border-mikan/60 ml-3 sm:ml-24 space-y-7">
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-mikan border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">8:45</time>
+        <h3 class="font-bold text-lg">出勤・着替え</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">車通勤が8割。駐車場からロッカーまでは歩いて2分です。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-mikan border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">9:00</time>
+        <h3 class="font-bold text-lg">朝礼とストレッチ</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">今日の出荷量と担当エリアを確認します。5分ほど体をほぐしてからスタート。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-mikan border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">9:15</time>
+        <h3 class="font-bold text-lg">午前のピッキング</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">午後の便で出る店舗の分を集めます。10:30に10分の休憩があります。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-tamago border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">12:00</time>
+        <h3 class="font-bold text-lg">お昼休憩（60分）</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">食堂の日替わり定食は380円。お弁当を持ってくる人のために、電子レンジを4台置いています。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-mikan border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">13:00</time>
+        <h3 class="font-bold text-lg">検品・梱包</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">2人1組で進めます。15:00に15分の休憩。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-mikan border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-mikan text-xl sm:absolute sm:-left-24 sm:top-0">16:30</time>
+        <h3 class="font-bold text-lg">翌日の準備・片づけ</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">棚の補充と、空いた段ボールの回収。日報は端末のボタンを3つ押すだけです。</p>
+      </li>
+      <li class="reveal relative pl-8">
+        <span class="absolute -left-[13px] top-1 w-5 h-5 rounded-full bg-wakaba border-4 border-cream" aria-hidden="true"></span>
+        <time class="font-maru font-black text-wakaba text-xl sm:absolute sm:-left-24 sm:top-0">18:00</time>
+        <h3 class="font-bold text-lg">退勤</h3>
+        <p class="mt-1.5 leading-loose text-[15px]">出荷のトラックは17:30に出るので、そのあとに仕事が残ることはほとんどありません。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 給与・待遇 -->
+<section id="taigu" class="bg-mikan py-16 sm:py-24" aria-labelledby="taigu-h">
+  <div class="max-w-4xl mx-auto px-5">
+    <h2 id="taigu-h" class="reveal font-maru font-black text-3xl sm:text-4xl text-white">給与・待遇</h2>
+    <div class="reveal mt-8 bg-paper rounded-3xl border-2 border-kogecha shadow-[6px_6px_0_#3a2a20] overflow-hidden">
+      <table class="w-full text-[15px] leading-loose">
+        <caption class="sr-only">募集要項（給与・勤務時間・休日・福利厚生）</caption>
+        <tbody class="divide-y-2 divide-kogecha/10">
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell sm:w-44 text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">雇用形態</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">パート・アルバイト／正社員（どちらも試用期間2か月・条件は同じ）</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">給与</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">
+              パート：<b class="font-maru font-black text-xl text-mikan">時給1,250円〜1,400円</b><br>
+              正社員：<b class="font-maru font-black text-xl text-mikan">月給235,000円〜</b><br>
+              <span class="text-sm">土曜日は時給＋100円。昇給は年1回（4月）。</span>
+            </td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">勤務時間</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">9:00〜18:00（休憩85分）<br>パートは週3日・1日4時間から。「9:00〜13:00だけ」「扶養の範囲内で」も相談できます。</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">休日</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">日曜・祝日＋シフトで週1日（正社員は年間休日112日）<br>有給休暇は入社6か月後に10日。昨年度の取得率は78％でした。</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">賞与</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">正社員：年2回（昨年度実績 計2.4か月分）<br>パート：年2回の寸志（勤務時間に応じて1万〜5万円）</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">交通費</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">月30,000円まで支給。車・バイク・自転車通勤OK（無料駐車場80台）</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">福利厚生</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">社会保険完備／制服・安全靴の貸与／食堂（定食380円）／フォークリフト免許の取得費用を全額補助／正社員登用あり（昨年度4名）</td>
+          </tr>
+          <tr class="block sm:table-row">
+            <th scope="row" class="block sm:table-cell text-left align-top font-bold bg-mikanlight px-6 py-3 sm:py-5">勤務地</th>
+            <td class="block sm:table-cell px-6 py-4 sm:py-5">〇〇県〇〇市〇〇町4-5-6（架空） ミナト坂ロジ 第2物流センター</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 先輩の声 -->
+<section id="koe" class="py-16 sm:py-24" aria-labelledby="koe-h">
+  <div class="max-w-5xl mx-auto px-5">
+    <div class="reveal">
+      <h2 id="koe-h" class="font-maru font-black text-3xl sm:text-4xl">先輩の声</h2>
+      <p class="mt-4 leading-loose">入社のきっかけと、実際に働いてみてどうだったかを聞きました。</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <figure class="reveal bg-paper rounded-3xl border-2 border-kogecha p-7 md:mt-0">
+        <div class="flex items-center gap-4">
+          <svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="#ffe3cc"/><circle cx="34" cy="30" r="15" fill="#ffe9d6" stroke="#3a2a20" stroke-width="3"/><path d="M19 30c0-11 7-17 15-17s15 6 15 17c-3-6-8-9-15-9s-12 3-15 9z" fill="#3a2a20"/><path d="M19 30v12M49 30v12" stroke="#3a2a20" stroke-width="4" stroke-linecap="round"/><path d="M29 35c3 3 7 3 10 0" fill="none" stroke="#3a2a20" stroke-width="2.5" stroke-linecap="round"/><path d="M14 68c2-12 10-18 20-18s18 6 20 18z" fill="#2f7a5b"/></svg>
+          <figcaption class="leading-snug"><span class="block font-maru font-black text-lg">Aさん（40代）</span><span class="block text-sm mt-1">パート・入社3年目<br>前職：スーパーのレジ</span></figcaption>
+        </div>
+        <blockquote class="mt-5 leading-loose text-[15px]">子どもの学校行事に合わせて、月ごとにシフトを出せるのが助かっています。急に熱を出した日も、朝に電話1本で休めました。立ち仕事なのは前と同じですが、歩くぶん腰は楽になりました。</blockquote>
+      </figure>
+      <figure class="reveal bg-paper rounded-3xl border-2 border-kogecha p-7 md:mt-8">
+        <div class="flex items-center gap-4">
+          <svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="#dcefe2"/><circle cx="34" cy="30" r="15" fill="#ffe9d6" stroke="#3a2a20" stroke-width="3"/><path d="M19 27c1-10 7-15 15-15s14 5 15 15c-9 1-21 0-30 0z" fill="#3a2a20"/><path d="M29 35c3 3 7 3 10 0" fill="none" stroke="#3a2a20" stroke-width="2.5" stroke-linecap="round"/><path d="M14 68c2-12 10-18 20-18s18 6 20 18z" fill="#d9541e"/></svg>
+          <figcaption class="leading-snug"><span class="block font-maru font-black text-lg">Bさん（20代）</span><span class="block text-sm mt-1">正社員・入社2年目<br>前職：飲食店のホール</span></figcaption>
+        </div>
+        <blockquote class="mt-5 leading-loose text-[15px]">夜遅い仕事をやめたくて転職しました。毎日18時に終わるので、週2回のフットサルに行けています。去年、会社のお金でフォークリフトの免許を取り、手当が月8,000円つくようになりました。</blockquote>
+      </figure>
+      <figure class="reveal bg-paper rounded-3xl border-2 border-kogecha p-7 md:mt-16">
+        <div class="flex items-center gap-4">
+          <svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="#fff0bf"/><circle cx="34" cy="30" r="15" fill="#ffe9d6" stroke="#3a2a20" stroke-width="3"/><path d="M20 24c3-8 8-11 14-11s11 3 14 11" fill="none" stroke="#9a938c" stroke-width="5" stroke-linecap="round"/><circle cx="28" cy="30" r="4.5" fill="none" stroke="#3a2a20" stroke-width="2"/><circle cx="40" cy="30" r="4.5" fill="none" stroke="#3a2a20" stroke-width="2"/><path d="M32.5 30h3" stroke="#3a2a20" stroke-width="2"/><path d="M30 38c3 2 5 2 8 0" fill="none" stroke="#3a2a20" stroke-width="2.5" stroke-linecap="round"/><path d="M14 68c2-12 10-18 20-18s18 6 20 18z" fill="#3a2a20"/></svg>
+          <figcaption class="leading-snug"><span class="block font-maru font-black text-lg">Cさん（60代）</span><span class="block text-sm mt-1">パート・入社5年目<br>前職：事務（定年退職）</span></figcaption>
+        </div>
+        <blockquote class="mt-5 leading-loose text-[15px]">定年後、体を動かす仕事がしたくて応募しました。週3日、午前の4時間だけ働いています。最初は端末の操作が不安でしたが、3日目には一人で回れるようになりました。</blockquote>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 応募の流れ -->
+<section id="nagare" class="bg-wakabalight py-16 sm:py-24" aria-labelledby="nagare-h">
+  <div class="max-w-5xl mx-auto px-5">
+    <div class="reveal">
+      <h2 id="nagare-h" class="font-maru font-black text-3xl sm:text-4xl">応募の流れ</h2>
+      <p class="mt-4 leading-loose">応募から入社まで、早い方で1週間ほどです。</p>
+    </div>
+    <ol class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <li class="reveal bg-paper rounded-3xl p-6 border-2 border-wakaba">
+        <span class="inline-flex w-11 h-11 rounded-full bg-wakaba text-white font-maru font-black text-xl items-center justify-center" aria-hidden="true">1</span>
+        <h3 class="font-maru font-black text-lg mt-4">フォームから応募</h3>
+        <p class="mt-2 text-[15px] leading-loose">入力は5項目、1分ほど。履歴書はこの時点では必要ありません。</p>
+      </li>
+      <li class="reveal bg-paper rounded-3xl p-6 border-2 border-wakaba">
+        <span class="inline-flex w-11 h-11 rounded-full bg-wakaba text-white font-maru font-black text-xl items-center justify-center" aria-hidden="true">2</span>
+        <h3 class="font-maru font-black text-lg mt-4">採用担当から連絡</h3>
+        <p class="mt-2 text-[15px] leading-loose">2営業日以内に、電話かメールで面接の日を相談します。</p>
+      </li>
+      <li class="reveal bg-paper rounded-3xl p-6 border-2 border-wakaba">
+        <span class="inline-flex w-11 h-11 rounded-full bg-wakaba text-white font-maru font-black text-xl items-center justify-center" aria-hidden="true">3</span>
+        <h3 class="font-maru font-black text-lg mt-4">面接と倉庫の見学</h3>
+        <p class="mt-2 text-[15px] leading-loose">合わせて40分ほど。普段着で大丈夫です。実際の棚と端末を見てもらいます。</p>
+      </li>
+      <li class="reveal bg-paper rounded-3xl p-6 border-2 border-wakaba">
+        <span class="inline-flex w-11 h-11 rounded-full bg-wakaba text-white font-maru font-black text-xl items-center justify-center" aria-hidden="true">4</span>
+        <h3 class="font-maru font-black text-lg mt-4">結果のご連絡・入社</h3>
+        <p class="mt-2 text-[15px] leading-loose">面接から3日以内にお返事します。入社日は希望に合わせて決めます。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 応募フォーム -->
+<section id="oubo" class="py-16 sm:py-24" aria-labelledby="oubo-h">
+  <div class="max-w-2xl mx-auto px-5">
+    <div class="reveal text-center">
+      <h2 id="oubo-h" class="font-maru font-black text-3xl sm:text-4xl">応募フォーム</h2>
+      <p class="mt-4 leading-loose">「まずは見学だけ」「質問だけ」でもかまいません。</p>
+    </div>
+    <form class="reveal mt-9 bg-paper rounded-3xl border-2 border-kogecha shadow-[6px_6px_0_#3a2a20] p-6 sm:p-10 space-y-6" onsubmit="return false" novalidate aria-describedby="form-note">
+      <p id="form-note" class="bg-tamago/60 border-2 border-kogecha rounded-xl px-4 py-3 text-sm font-bold text-center">サンプルのため送信されません</p>
+      <div>
+        <label for="f-name" class="block font-bold">お名前 <span class="ml-1 text-xs bg-mikan text-white rounded px-1.5 py-0.5 align-middle">必須</span></label>
+        <input id="f-name" name="name" type="text" autocomplete="off" placeholder="例）港坂 はなこ" class="mt-2 w-full rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 focus:border-mikan focus:outline-none focus:ring-2 focus:ring-mikan/30">
+      </div>
+      <div>
+        <label for="f-tel" class="block font-bold">電話番号 <span class="ml-1 text-xs bg-mikan text-white rounded px-1.5 py-0.5 align-middle">必須</span></label>
+        <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="off" placeholder="例）000-0000-0000" class="mt-2 w-full rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 focus:border-mikan focus:outline-none focus:ring-2 focus:ring-mikan/30">
+      </div>
+      <div>
+        <label for="f-mail" class="block font-bold">メールアドレス <span class="ml-1 text-xs bg-kogecha/15 rounded px-1.5 py-0.5 align-middle">任意</span></label>
+        <input id="f-mail" name="mail" type="email" autocomplete="off" placeholder="例）sample@example.com" class="mt-2 w-full rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 focus:border-mikan focus:outline-none focus:ring-2 focus:ring-mikan/30">
+      </div>
+      <fieldset>
+        <legend class="font-bold">希望の働き方 <span class="ml-1 text-xs bg-mikan text-white rounded px-1.5 py-0.5 align-middle">必須</span></legend>
+        <div class="mt-3 grid sm:grid-cols-3 gap-3">
+          <label class="flex items-center gap-3 rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 cursor-pointer has-[:checked]:border-mikan has-[:checked]:bg-mikanlight">
+            <input type="radio" name="style" value="part" class="w-5 h-5 accent-[#d9541e]" checked> パート
+          </label>
+          <label class="flex items-center gap-3 rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 cursor-pointer has-[:checked]:border-mikan has-[:checked]:bg-mikanlight">
+            <input type="radio" name="style" value="full" class="w-5 h-5 accent-[#d9541e]"> 正社員
+          </label>
+          <label class="flex items-center gap-3 rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 cursor-pointer has-[:checked]:border-mikan has-[:checked]:bg-mikanlight">
+            <input type="radio" name="style" value="undecided" class="w-5 h-5 accent-[#d9541e]"> 相談したい
+          </label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="f-time" class="block font-bold">連絡がつきやすい時間帯 <span class="ml-1 text-xs bg-kogecha/15 rounded px-1.5 py-0.5 align-middle">任意</span></label>
+        <select id="f-time" name="time" class="mt-2 w-full rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 focus:border-mikan focus:outline-none focus:ring-2 focus:ring-mikan/30">
+          <option>いつでもよい</option>
+          <option>午前（9:00〜12:00）</option>
+          <option>午後（13:00〜17:00）</option>
+          <option>夕方（17:00〜19:00）</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-msg" class="block font-bold">質問・伝えておきたいこと <span class="ml-1 text-xs bg-kogecha/15 rounded px-1.5 py-0.5 align-middle">任意</span></label>
+        <textarea id="f-msg" name="msg" rows="4" placeholder="例）週3日、午前中だけの勤務はできますか？" class="mt-2 w-full rounded-xl border-2 border-kogecha/40 bg-white px-4 py-3 focus:border-mikan focus:outline-none focus:ring-2 focus:ring-mikan/30"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-mikan text-white font-maru font-black text-lg rounded-full py-4 shadow-[0_5px_0_#3a2a20] hover:translate-y-[2px] hover:shadow-[0_3px_0_#3a2a20] transition-all">この内容で応募する</button>
+      <p class="text-sm text-center">サンプルのため送信されません。入力した内容はどこにも保存されません。</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="bg-kogecha text-white">
+  <div class="max-w-5xl mx-auto px-5 py-10 text-sm leading-loose">
+    <p class="font-maru font-black text-lg">株式会社ミナト坂ロジ 第2物流センター</p>
+    <p class="text-white/85">〇〇県〇〇市〇〇町4-5-6（架空）／採用担当：総務課</p>
+  </div>
+  <p class="border-t border-white/20 px-5 py-5 text-center text-xs text-white/85">このサイトはポートフォリオ用のサンプルです。会社・店舗・人物はすべて架空です。</p>
+</footer>
+
+<!-- スマホ用の固定ボタン -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-cream/95 border-t-2 border-kogecha/10 px-4 py-3">
+  <a href="#oubo" class="flex items-center justify-center bg-mikan text-white font-maru font-black rounded-full py-3.5 shadow-[0_4px_0_#3a2a20]">1分で応募する（履歴書不要）</a>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var menu = document.getElementById('mobileMenu');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+    }
+    btn.addEventListener('click', function () { setMenu(menu.classList.contains('hidden')); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+    var items = document.querySelectorAll('.reveal');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
