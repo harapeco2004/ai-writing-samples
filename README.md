@@ -12,3 +12,12 @@
 | サンプル | 内容 | 使用技術 |
 |---|---|---|
 | [予約候補日の自動抽出](gas_reservation_slots/) | スタッフ・部屋・スタジオの予定を見比べて、全部が空いている時間帯だけを予約候補として一覧にする | Google Apps Script、Googleカレンダー、スプレッドシート |
+
+## Webサイト（LP）制作サンプル
+
+どちらも架空の店舗のサンプルです。
+
+| サンプル | 内容 | 使用技術 |
+|---|---|---|
+| [LUMOKA COFFEE](https://harapeco2004.github.io/ai-writing-samples/sample_cafe/)（[コード](sample_cafe/)） | 黒基調のコーヒー店LP。スクロールで縮む固定ヘッダー、Blenderで描画したカップの画像 | HTML、Tailwind CSS、JavaScript、Blender（Python） |
+| [半月焙煎所](https://harapeco2004.github.io/ai-writing-samples/sample_roastery/)（[コード](sample_roastery/)） | 小さな焙煎所のLP。明朝体と縦書きを使った誌面風のレイアウト、今月の豆と値段表 | HTML、Tailwind CSS |
